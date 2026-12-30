@@ -42,6 +42,25 @@ Autoría: `POP_GA_DEAP.py` es el código de clase del profesor Angel A. Juan, si
 
 Los datos proceden de [LINGO](https://www.lindo.com/downloads/LINGO_text/Chapter13.pdf) (`rpop_data_1.txt`) y [JuMP](https://jump.dev/JuMP.jl/stable/tutorials/nonlinear/portfolio/) (`rpop_data_2.txt`).
 
+## 02a_random_greedy
+
+Compara una heurística voraz y una búsqueda aleatoria para el problema de la mochila 0-1 en 10 instancias pequeñas de Pisinger (de 4 a 23 objetos). La búsqueda aleatoria se ejecuta con las semillas 1 a 10. Calcula el gap frente al óptimo y mide los tiempos.
+
+Con Python 3.11, en Windows y desde `02a_random_greedy`:
+
+```
+python -m venv venv
+venv\Scripts\python -m pip install -r requirements.txt
+venv\Scripts\python knapsack.py
+venv\Scripts\python plots.py
+```
+
+`knapsack.py` tarda menos de un minuto y escribe los resultados. `plots.py` crea las gráficas en `figures/`.
+
+Autoría: en `knapsack.py`, las funciones `greedy_knapsack` (líneas 31-49) y `random_knapsack` (líneas 52-68) son código de clase del profesor Angel A. Juan, sin cambios. `read_instance` (líneas 17-28) adapta su lectura de datos de `Knapsack_GA.py`. El resto de `knapsack.py` y `plots.py` son añadidos.
+
+Los datos son de [knapsack-01-instances](https://github.com/dnlfm/knapsack-01-instances/tree/main/pisinger_instances_01_KP).
+
 ## 12_45_knapsack_ga
 
 Resuelve el problema de la mochila 0-1 de la turista (22 objetos, 400 dag) con un algoritmo genético. Lo ejecuta con las semillas 1 a 30 y compara el valor con el óptimo, 1030.

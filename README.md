@@ -4,9 +4,9 @@ Código de las actividades de Heuristic Algorithms in Transport and Finance (MUC
 
 ## 01a_portfolio
 
-Frontera eficiente del problema básico de optimización de carteras para port1 a port5, con Pyomo y HiGHS. Compara el riesgo con el publicado (portef1 a portef5) y mide los tiempos.
+Calcula la frontera eficiente del problema básico de optimización de carteras para port1 a port5, con Pyomo y HiGHS. Compara el riesgo con el publicado (portef1 a portef5) y mide los tiempos.
 
-Con Python 3.11, desde `01a_portfolio` (en Windows):
+Con Python 3.11, en Windows y desde `01a_portfolio`:
 
 ```
 python -m venv venv
@@ -15,7 +15,10 @@ venv\Scripts\python pop.py
 venv\Scripts\python plots.py
 ```
 
-- `pop.py` tarda alrededor de un minuto. Escribe `results.txt` y `frontier1.txt` a `frontier5.txt`.
-- `plots.py` lee esos archivos y crea las gráficas en `figures/`.
+`pop.py` tarda alrededor de un minuto y escribe los resultados. `plots.py` crea las gráficas en `figures/`.
 
-Datos: [OR-Library](https://people.brunel.ac.uk/~mastjjb/jeb/orlib/portinfo.html), J. E. Beasley. Fuentes de las gráficas: Inconsolata y Source Serif 4, licencia SIL OFL 1.1.
+Los datos son de la [OR-Library](https://people.brunel.ac.uk/~mastjjb/jeb/orlib/portinfo.html) (Chang et al., 2000):
+
+> Chang, T.-J., Meade, N., Beasley, J. E. y Sharaiha, Y. M. (2000). Heuristics for cardinality constrained portfolio optimisation. *Computers & Operations Research*, 27, 1271-1302.
+
+Las fuentes de las gráficas, Inconsolata y Source Serif 4, tienen licencia SIL OFL 1.1.

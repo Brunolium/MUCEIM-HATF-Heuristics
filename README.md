@@ -22,3 +22,22 @@ Los datos son de la [OR-Library](https://people.brunel.ac.uk/~mastjjb/jeb/orlib/
 > Chang, T.-J., Meade, N., Beasley, J. E. y Sharaiha, Y. M. (2000). Heuristics for cardinality constrained portfolio optimisation. *Computers & Operations Research*, 27, 1271-1302.
 
 Las fuentes de las gráficas, Inconsolata y Source Serif 4, tienen licencia SIL OFL 1.1.
+
+## 12_53_portfolio_ga
+
+Resuelve el problema de optimización de carteras con un algoritmo genético en DEAP, para dos instancias de 3 activos. Lo ejecuta con las semillas 1 a 10 y compara el riesgo con el óptimo.
+
+Con Python 3.11, en Windows y desde `12_53_portfolio_ga`:
+
+```
+python -m venv venv
+venv\Scripts\python -m pip install -r requirements.txt
+venv\Scripts\python runs.py
+venv\Scripts\python plots.py
+```
+
+`runs.py` tarda unos 3 minutos y escribe los resultados. `plots.py` crea las gráficas en `figures/`.
+
+Autoría: `POP_GA_DEAP.py` es el código de clase del profesor Angel A. Juan, sin cambios. Solo se adapta la línea 9, el nombre del archivo de datos, y lo hace `runs.py` al ejecutarlo. `runs.py` y `plots.py` son añadidos.
+
+Los datos proceden de [LINGO](https://www.lindo.com/downloads/LINGO_text/Chapter13.pdf) (`rpop_data_1.txt`) y [JuMP](https://jump.dev/JuMP.jl/stable/tutorials/nonlinear/portfolio/) (`rpop_data_2.txt`).

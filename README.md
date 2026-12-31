@@ -79,3 +79,38 @@ venv\Scripts\python plots.py
 Autoría: `Knapsack_GA.py` es el código de clase del profesor Angel A. Juan, sin ninguna línea adaptada. `runs.py` y `plots.py` son añadidos.
 
 Los datos, `tourist.txt`, son los del ejemplo de clase.
+
+## 02b_cws_vrp
+
+Resuelve el problema de rutas de vehículos con capacidad (VRP) con la heurística de ahorros de Clarke y Wright (CWS) en 33 instancias clásicas. Compara el coste con la tabla de Juan et al. (2011) y con la mejor solución conocida, y mide los tiempos.
+
+Con Python 3.13 y desde `02b_cws_vrp`:
+
+```
+python -m venv venv
+venv/bin/python -m pip install -r requirements.txt
+venv/bin/python run_all.py
+venv/bin/python plots.py
+```
+
+En Windows, `venv\Scripts\python` en lugar de `venv/bin/python`. `run_all.py` tarda unos segundos y escribe `results.csv`. `plots.py` crea las gráficas en `figures/`. Con `cws_heuristic.py` se resuelve solo A-n80-k10, como en clase.
+
+Autoría: `vrp_objects.py` y `vrp_visualization.py` son código de clase del profesor Angel A. Juan, sin cambios. `cws_heuristic.py` también es suyo, adaptado con ayuda de IA; las líneas cambiadas llevan la marca [D1] o [D4]. `run_all.py` y `plots.py` son añadidos.
+
+Los datos, `vrp-data/`, son los de la carpeta de clase. `jors_table.csv` recoge tres columnas de la tabla 1 de:
+
+> Juan, A. A., Faulín, J., Jorba, J., Riera, D., Masip, D. y Barrios, B. (2011). On the use of Monte Carlo simulation, cache and splitting techniques to improve the Clarke and Wright savings heuristics. *Journal of the Operational Research Society*, 62(6), 1085-1097.
+
+## 03a_br
+
+Compara una heurística voraz para la mochila 0-1 con su versión con biased randomization (BR), en una instancia de 50 objetos y capacidad 1000.
+
+Con Python 3, sin instalar nada, y desde `03a_br`:
+
+```
+python bra_knapsack.py
+```
+
+La voraz da 2447 y la BR, con 1000 repeticiones, 2451. El código no fija semilla.
+
+Autoría: `bra_knapsack.py` es el código de clase del profesor Angel A. Juan, sin cambios. Los datos, `knapPI_1_50_1000.csv`, son los de la carpeta de clase.
